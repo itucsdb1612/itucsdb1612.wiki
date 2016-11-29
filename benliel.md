@@ -10,3 +10,4 @@
 # Milestone 5
 ![](https://github.com/itucsdb1612/itucsdb1612/blob/master/wiki_screenshots/benliel/error_send_message.png?raw=true)
 ![](https://github.com/itucsdb1612/itucsdb1612/blob/master/wiki_screenshots/benliel/list_messages.png?raw=true)
+![](https://raw.githubusercontent.com/itucsdb1612/itucsdb1612/master/wiki_screenshots/benliel/compose_message.png)
